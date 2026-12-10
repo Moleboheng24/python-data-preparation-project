@@ -1,0 +1,17 @@
+[
+    {
+        "Product Category": "Beauty",
+        "Department": "Personal Care",
+        "Description": "Beauty and personal care products"
+    },
+    {
+        "Product Category": "Clothing",
+        "Department": "Fashion",
+        "Description": "Clothing and fashion products"
+    },
+    {
+        "Product Category": "Electronics",
+        "Department": "Technology",
+        "Description": "Electronic devices and accessories"
+    }
+]
